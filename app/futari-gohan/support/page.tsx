@@ -64,6 +64,9 @@ export default function FutariGohanSupportPage() {
                 <a className="underline underline-offset-4" href="mailto:tada@manyconnection.co.jp">tada@manyconnection.co.jp</a>
               </p>
             </section>
+            <p className="border-t border-border pt-6 text-sm">
+              関連ページ: <Link href="/futari-gohan/terms" className="underline underline-offset-4">利用規約</Link> ・ <Link href="/futari-gohan/privacy-policy" className="underline underline-offset-4">プライバシーポリシー</Link>
+            </p>
           </div>
         </div>
       </main>

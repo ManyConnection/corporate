@@ -1,6 +1,7 @@
 import { Footer } from "@/components/footer"
 import { Header } from "@/components/header"
 import type { Metadata } from "next"
+import Link from "next/link"
 
 export const metadata: Metadata = {
   title: "ふたりのお願い プライバシーポリシー",
@@ -101,7 +102,10 @@ export default function FutariGohanPrivacyPolicyPage() {
               </p>
             </section>
 
-            <p className="border-t border-border pt-6 text-sm">制定日: 2026年11月18日</p>
+            <p className="border-t border-border pt-6 text-sm">
+              関連ページ: <Link href="/futari-gohan/terms" className="underline underline-offset-4">利用規約</Link> ・ <Link href="/futari-gohan/support" className="underline underline-offset-4">サポート</Link>
+            </p>
+            <p className="text-sm">制定日: 2026年11月18日</p>
           </div>
         </div>
       </main>
