@@ -146,6 +146,14 @@ export function ServicesSection() {
               </Button>
             </Link>
           </div>
+
+          <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
+            自社サービスの
+            <a href="https://tsukiakari-fortune-jp.pages.dev/" className="text-foreground underline underline-offset-4">
+              無料占い「月灯り」
+            </a>
+            では、12星座別の今日の運勢と占いの読みものを公開しています。
+          </p>
         </div>
       </div>
     </section>
