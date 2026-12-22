@@ -33,7 +33,9 @@ export default function BeforeAfterRecordSupportPage() {
             <section>
               <h2 className="mb-3 text-xl font-semibold text-foreground">写真を記録して比較する</h2>
               <ol className="list-decimal space-y-2 pl-6">
-                <li>「管理」でプロジェクトを作成し、記録したいプロジェクトを選びます。</li>
+                <li>
+                  「管理」でプロジェクトを作成します。複数ある場合は、「ホーム」で記録したいプロジェクトをタップして選びます。
+                </li>
                 <li>「撮影」でポーズを選んで撮るか、写真ライブラリから画像を選んで保存します。</li>
                 <li>
                   同じプロジェクトに2枚以上の写真を保存したら「比較」を開き、比較する写真と表示方法を選びます。
